@@ -33,9 +33,12 @@ git merge --allow-unrelated-histories origin/master
  ■アップロード
  git add .
  git commit -m “commit006“
+
  git push -f origin master
+
  ■取得
  git pull origin master
+
 
  ■取得強制
  git reset --hard origin/master
