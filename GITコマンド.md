@@ -24,9 +24,13 @@ git merge --allow-unrelated-histories origin/master
  
  
  git config --global user.name "yamamax55"
+
  git config --global user.email "htc.cjapl@gmail.com"
+
  git remote add origin https://github.com/yamamax55/kakeibo01.git
+
  cd プロジェクトフォルダに移動
+
  git init
  
 
