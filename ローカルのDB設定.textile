@@ -1,3 +1,4 @@
+<pre><code>
 # Database
 # https://docs.djangoproject.com/en/1.11/ref/settings/#databases
 
@@ -13,3 +14,4 @@ DATABASES = {
         'PORT': '',
     }
 }
+</code></pre>
